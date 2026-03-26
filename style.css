@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8ecc3;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #8f1111;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.botao-header {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f3d5b5;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-header a {
+    text-decoration: none;
+    color: #8f1111;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+nav {
+    width: 220px;
+    background-color: #8f1111;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    margin-bottom: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #fbcfe8;
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+#inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #e2c29c;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h1 {
+    margin-bottom: 15px;
+}
+
+.hero-texto p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.botao-hero {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8f1111;
+    color: white;
+    cursor: pointer;
+}
+
+.botao-hero a {
+    text-decoration: none;
+    color: #e2c29c;
+}
+
+.hero-imagem img {
+    width: 320px;
+    border-radius: 10px;
+    display: block;
+}
+
+#sobre {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+#sobre h2 {
+    margin-bottom: 12px;
+}
+
+#sobre p {
+    line-height: 1.6;
+}
+
+#cursos {
+    display: flex;
+    gap: 20px;
+}
+
+#cursos article,
+#professores article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    text-align: center;
+}
+
+#cursos article img,
+#professores article img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+#cursos article h3,
+#professores article h3 {
+    margin-bottom: 10px;
+}
+
+#cursos article p,
+#professores article p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+#cursos article button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8f1111;
+    color: white;
+    cursor: pointer;
+}
+
+#professores {
+    display: flex;
+    gap: 20px;
+}
+
+#contato {
+    background-color: #e2c29c;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+#contato h2 {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    background-color: #8f1111;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #8f1111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
