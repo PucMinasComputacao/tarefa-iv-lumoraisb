@@ -1,1 +1,10 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/PZr9oUpF)
+Dados básicos:
+Luiza Morais Braga
+917362
+
+Organizações e Equipes
+
+Este projeto consiste em uma página web para uma escola de música fictícia, apresentando seus cursos, professores e informações de contato. Foi desenvolvido utilizando HTML e CSS, com foco em layout e organização estrutural.
+
+![Wireframe](./wireframe.png)
+![Home](./home.png)
